@@ -1,0 +1,9 @@
+1. Send request to /login to get JWT
+2. Decode token using jwt.io
+3. Identify algorithm HS256
+4. Secret is weak (12345)
+5. Modify payload: role = admin
+6. Re-sign token using same secret
+7. Send request to /admin with new token
+8. Capture flag
+
